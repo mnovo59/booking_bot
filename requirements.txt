@@ -1,0 +1,7 @@
+aiogram>=3.34,<4
+SQLAlchemy[asyncio]>=2.0,<2.1
+aiosqlite>=0.22,<1
+pydantic-settings>=2.7,<3
+python-dotenv>=1.0,<2
+APScheduler>=3.11,<4
+pytz>=2024.1
